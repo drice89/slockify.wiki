@@ -82,3 +82,6 @@ memberships
 |membership_id| integer |not null, indexed, polymorphic|
 |membership_type|string | direct, channel, or group, not null, indexed| 
 
+
+admins table?
+
