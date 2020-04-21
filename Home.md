@@ -1,3 +1,3 @@
 Welcome to the slockify wiki!
 
-* Database Schema
+* [Database Schema](https://github.com/drice89/slockify/wiki/Database_schema)
