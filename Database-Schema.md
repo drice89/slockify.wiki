@@ -44,6 +44,7 @@ attachments
 |id	          |integer	  |not null, primary key|
 |attachment_url	        |text	      |not null|
 |message_id| integer | not null, indexed, foreign key|
+|uploader_id| integer | not null, indexed, foreign key|
 |created_at	|datetime	|not null
 |updated_at	|datetime	|not null
 
