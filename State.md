@@ -1,4 +1,5 @@
-```{
+```
+{
   entities : {
     users: {
       id: {
@@ -79,4 +80,5 @@
     sessionErrors: [],
     messageErrors:[]
   }
-}```
+}
+```
