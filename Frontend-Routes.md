@@ -18,11 +18,12 @@ The following routes, defined in `App`, will render components to the right of t
 * `/:user_id/:conversation_id`
   * path to channel/direct message/group message
   * `TitleHeader`
-  * `DateHeader`
+  * `DayDivider`
   * `Message`
     * `MessageHeader` including user avatar, author display name, time the message was sent
     * `Attachments`
     * `Reactions`
+  * `TextInput`
 * `/:user_id/:conversation_id/details/top`
   * Open right side `Panel`
   * `/:user_id/:conversation_id/details/playlist`
