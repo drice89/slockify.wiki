@@ -9,9 +9,9 @@ Our components are organized as follows
     * Right side panel
 
 * /
- * Splash
+  * Splash
 * /login
- * SessionForm
+  * SessionForm
 * /signup
  * SessionForm
 * /:user_id/:conversation_id
