@@ -4,7 +4,11 @@ Our components are organized as follows
 * `Root`
   * `App`
     * `Search Bar` (header)
-    * `Menu` (navbar and conversation sub components -> broken down below)
+    * `Menu`
+       * `StaticNav`
+          * link to `Mentions & Reactions`, link to `ChannelIndex`, link to `People`
+       * `ChannelList`
+       * `DirectMessages`
     * Main chat component
     * Right side `Panel`
 
