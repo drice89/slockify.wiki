@@ -1,13 +1,14 @@
 ### Frontend Routes
 
 Our components are organized as follows
-* Root
-  * App
-    * Search Bar (header)
-    * Sidebar (navbar and conversation sub components -> broken down below)
+* `Root`
+  * `App`
+    * `Search Bar` (header)
+    * `Menu` (navbar and conversation sub components -> broken down below)
     * Main chat component
-    * Right side panel
+    * Right side `Panel`
 
+The following routes, defined in `App`, will render components to the right of the left `Menu`
 * /
   * Splash
 * /login
