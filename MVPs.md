@@ -1,4 +1,4 @@
-
+Slockify - A slack clone with collaborative Spotify playlists on each channel
 
 ## New account creation, login, and guest/demo login (2 days, 4/28/20)
   * Users can sign up, sign in, log out
