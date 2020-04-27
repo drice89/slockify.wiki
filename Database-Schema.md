@@ -52,30 +52,6 @@
 * has many `messages`
 * has many members users `memberships`
 
-`reactions`
-|column name	|data type	|details|
-|---	          |---	        |---	      |
-|`id`	          |integer	  |not null, primary key|
-|`body`	        |text	      |not null|
-|`message_id`| integer | not null, indexed, foreign key|
-|`author_id`	  |integer	  |not null, indexed, foreign key|
-|`created_at`	|datetime	|not null
-|`updated_at`	|datetime	|not null
-* belongs to `messages` through the foreign key `message_id`
-* belongs to a `users` through the foreign key `author_id`
-
-`attachments`
-|column name	|data type	|details|
-|---	          |---	        |---	      |
-|`id`	          |integer	  |not null, primary key|
-|`attachment_url`	        |text	      |not null|
-|`message_id`| integer | not null, indexed, foreign key|
-|`uploader_id`| integer | not null, indexed, foreign key|
-|`created_at`	|datetime	|not null
-|`updated_at`	|datetime	|not null
-* belongs to `messages` through the foreign key `message_id`
-* belongs to a `users` through the foreign key `uploader_id`
-
 `memberships`
 |column name	          |data type	  |details|
 |--- |--- |---
