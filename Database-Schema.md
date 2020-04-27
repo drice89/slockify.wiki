@@ -15,7 +15,7 @@
 |`created_at`	    |datetime     |not null                   |
 |`updated_at`	    |datetime	    |not null  	                |
 * has many `messages`
-* has many conversations through `memberships`
+* has many `conversations` through `memberships`
 
 `messages`
 
@@ -59,6 +59,8 @@
 |`author_id`	  |integer	  |not null, indexed, foreign key|
 |`created_at`	|datetime	|not null
 |`updated_at`	|datetime	|not null
+* belongs to `messages` through the foreign key `message_id`
+* belongs to a `users` through the foreign key `author_id`
 
 `attachments`
 |column name	|data type	|details|
@@ -69,16 +71,19 @@
 |`uploader_id`| integer | not null, indexed, foreign key|
 |`created_at`	|datetime	|not null
 |`updated_at`	|datetime	|not null
-
+* belongs to `messages` through the foreign key `message_id`
+* belongs to a `users` through the foreign key `uploader_id`
 
 `memberships`
 |column name	          |data type	  |details|
 |--- |--- |---
+|`id`| integer |not null, indexed, primary key|
 |`member_id`|  integer	  |not null, indexed, foreign key|
-|`membership_id`| integer |not null, indexed, foreign key|
-|`membership_type`|string | direct, channel, or group, not null, indexed| 
+|`conversation_id`| integer |not null, indexed, foreign key|
 |`created_at`	|datetime	|not null
 |`updated_at`	|datetime	|not null
+* belongs to `users` through foreign key `member_id`
+* belongs to `conversations` through foreign key `conversation_id`
 
 `admins`
 
@@ -89,5 +94,7 @@
 |`conversation_id`| integer |not null, indexed, foreign key|
 |`created_at`	|datetime	|not null
 |`updated_at`	|datetime	|not null
+* belongs to `users` through foreign key `admin_user_id`
+* belongs to `conversations` through foreign key `conversation_id`
 
 
