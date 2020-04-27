@@ -42,18 +42,5 @@
 `PATCH` `/api/conversation/:id` - edit channel (add new user, change topic, etc)
 
 
-### **`Reaction`**
-
-`POST` `/api/:conversation_id/:message_id/reactions`
-
-`DELETE` `/api/:conversation_id/:message_id/reaction/:id`
-
-
-### **`Attachment`**
-
-`POST` `/api/:conversation_id/:message_id/attachments`
-
-`DELETE` `/api/:conversation_id/:message_id/attachment/:id`
-
 
 
