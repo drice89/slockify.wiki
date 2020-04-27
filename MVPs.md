@@ -5,11 +5,14 @@ Slockify - A slack clone with collaborative Spotify playlists on each channel
   * Users can use a demo login to try the site
   * Users can't use certain features without logging in 
 ## Hosting on Heroku (1 day, 4/29/20)
+  * Production version of the site hosted on Heroku
 ## Live chat (2 days, 5/1/20)
-  * User can send and receive messages, reactions, and attachments
+  * Users can send and receive messages
+  * Chat is updated in real time
+  * Includes CRUD operations: Users can create, read, update, and delete their messages. They can read messages sent to them.
 ## Channels (1 day, 5/2/20)
-  * User can create, join, and invite other users to channel
-  * User can admin channel
+  * Users can create, join, and invite other users to channel
+  * Users can administer a channel
 ## Direct Message (1 day, 5/3/20)
   * User can create direct message
 ## Teams or multi-person DM (1 day 5/4/20)
@@ -20,3 +23,6 @@ Slockify - A slack clone with collaborative Spotify playlists on each channel
 ## Bonus: Channel Playlist (2 days, 5/8/20)
   * When user adds channel, new playlist is created on channel side panel
   * User can type "/add_song {song name}" and add a song to playlist
+## Bonus: Reactions and Attachments (2 days, tbd)
+  * Users can send reactions and attachments
+  * Users can search for attachments
