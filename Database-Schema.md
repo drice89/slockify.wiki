@@ -16,7 +16,7 @@
 |`updated_at`	    |datetime	    |not null  	                |
 * has many `messages`
 * has many `conversations` through `memberships`
-* has many `attachements`
+* has many `attachments`
 * has many `reactions`
 
 `messages`
