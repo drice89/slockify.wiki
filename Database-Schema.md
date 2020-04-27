@@ -1,6 +1,6 @@
-users
+`users`
 
-|Column Name   	|data type   	|details   	|
+|column Name   	|data type   	|details   	|
 |---	          |---	        |---	      |
 |id   	        |integer   	  |not null, primary key      |
 |email          |string       |not null, indexed, unique  |
@@ -16,7 +16,7 @@ users
 |updated_at	    |datetime	    |not null  	                |
 
 
-messages
+`messages`
 
 |column name	|data type	|details|
 |---	          |---	        |---	      |
@@ -28,7 +28,7 @@ messages
 |updated_at	|datetime	|not null|
 
 
-conversations
+`conversations`
 |column name	|data type	|details
 |--- |--- |---
 |id	          |integer	  |not null, primary key|
@@ -42,7 +42,7 @@ conversations
 |updated_at	|datetime	|not null|
 
 
-reactions
+`reactions`
 |column name	|data type	|details|
 |---	          |---	        |---	      |
 |id	          |integer	  |not null, primary key|
@@ -52,7 +52,7 @@ reactions
 |created_at	|datetime	|not null
 |updated_at	|datetime	|not null
 
-attachments
+`attachments`
 |column name	|data type	|details|
 |---	          |---	        |---	      |
 |id	          |integer	  |not null, primary key|
@@ -63,13 +63,23 @@ attachments
 |updated_at	|datetime	|not null
 
 
-memberships
-|id	          |integer	  |not null, primary key|
+`memberships`
+|column name	          |data type	  |details|
 |--- |--- |---
 |member_id|  integer	  |not null, indexed, foreign key|
 |membership_id| integer |not null, indexed, foreign key|
 |membership_type|string | direct, channel, or group, not null, indexed| 
+|created_at	|datetime	|not null
+|updated_at	|datetime	|not null
 
+`admins`
 
-admins table?
+|column name	          |data type	  |details|
+|--- |--- |---
+|id| integer |not null, indexed, primary key|
+|admin_user_id|  integer	  |not null, indexed, foreign key|
+|conversation_id| integer |not null, indexed, foreign key|
+|created_at	|datetime	|not null
+|updated_at	|datetime	|not null
+
 
