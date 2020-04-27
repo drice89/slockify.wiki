@@ -23,7 +23,7 @@ messages
 |id	          |integer	  |not null, primary key|
 |body	        |text	      |not null|
 |author_id	  |integer	  |not null, indexed, foreign key|
-|recipient_id|	integer	  |not null, indexed, foreign key, polymorphic|
+|recipient_id|	integer	  |not null, indexed, foreign key|
 |recipient_type |string |channel or user or group, not null, indexed, polymorphic|
 |created_at	|datetime	|not null|
 |updated_at	|datetime	|not null|
@@ -56,6 +56,7 @@ conversations
 |description| text| allow null|
 |owner_id| integer |indexed, foreign key|
 |is_private?|	boolean	|not null|
+|playlist_url| text | not if type == "channel"
 |type| text | includes "direct_message", "group_message", or "channel"
 |created_at	|datetime	|not null|
 |updated_at	|datetime	|not null|
