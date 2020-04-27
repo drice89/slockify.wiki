@@ -24,9 +24,23 @@ messages
 |body	        |text	      |not null|
 |author_id	  |integer	  |not null, indexed, foreign key|
 |recipient_id|	integer	  |not null, indexed, foreign key|
-|recipient_type |string |channel or user or group, not null, indexed, polymorphic|
 |created_at	|datetime	|not null|
 |updated_at	|datetime	|not null|
+
+
+conversations
+|column name	|data type	|details
+|--- |--- |---
+|id	          |integer	  |not null, primary key|
+|name|	string	|not null, unique (would not be unique in the case of multiple workspaces)|
+|description| text| allow null|
+|owner_id| integer |indexed, foreign key|
+|is_private?|	boolean	|not null|
+|playlist_url| text | not if type == "channel"
+|type| text | includes "direct_message", "group_message", or "channel"
+|created_at	|datetime	|not null|
+|updated_at	|datetime	|not null|
+
 
 reactions
 |column name	|data type	|details|
@@ -47,19 +61,6 @@ attachments
 |uploader_id| integer | not null, indexed, foreign key|
 |created_at	|datetime	|not null
 |updated_at	|datetime	|not null
-
-conversations
-|column name	|data type	|details
-|--- |--- |---
-|id	          |integer	  |not null, primary key|
-|name|	string	|not null, unique (would not be unique in the case of multiple workspaces)|
-|description| text| allow null|
-|owner_id| integer |indexed, foreign key|
-|is_private?|	boolean	|not null|
-|playlist_url| text | not if type == "channel"
-|type| text | includes "direct_message", "group_message", or "channel"
-|created_at	|datetime	|not null|
-|updated_at	|datetime	|not null|
 
 
 memberships
