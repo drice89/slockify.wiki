@@ -1,11 +1,11 @@
 Slockify - A slack clone with collaborative Spotify playlists on each channel
 
 ## 1. New account creation, login, and guest/demo login (2 days, 4/28/20)
-  * Users can sign up, sign in, log out
-  * Users can use a demo login to try the site
-  * Users can't use certain features without logging in 
+    * Users can sign up, sign in, log out
+    * Users can use a demo login to try the site
+    * Users can't use certain features without logging in 
 ## 2. Hosting on Heroku (1 day, 4/29/20)
-  * Production version of the site hosted on Heroku
+    * Production version of the site hosted on Heroku
 3. ## Live chat (2 days, 5/1/20)
   * Users can send and receive messages
   * Chat is updated in real time
@@ -26,3 +26,4 @@ Slockify - A slack clone with collaborative Spotify playlists on each channel
 10. ## Bonus: Reactions and Attachments (2 days, tbd)
   * Users can send reactions and attachments
   * Users can search for attachments
+
