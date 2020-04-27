@@ -14,7 +14,8 @@
 |`session_token`	|string	      |not null, indexed, unique  |
 |`created_at`	    |datetime     |not null                   |
 |`updated_at`	    |datetime	    |not null  	                |
-
+* has many `messages`
+* has many conversations through `memberships`
 
 `messages`
 
@@ -26,6 +27,11 @@
 |`recipient_id`|	integer	  |not null, indexed, foreign key|
 |`created_at`	|datetime	|not null|
 |`updated_at`	|datetime	|not null|
+* `author_id` is a foreign key belonging to the `users` table.
+* `recipient_id is a foreign key belonging to the `conversations` table.
+* `messages` belong to both `users` and `conversations`
+* has many `reactions`
+* has many `attachments`
 
 
 `conversations`
@@ -37,10 +43,12 @@
 |`owner_id`| integer |indexed, foreign key|
 |`is_private?`|	boolean	|not null|
 |`playlist_url`| text | not if type == "channel"
-|`type`| text | includes "direct_message", "group_message", or "channel"
+|`type`| text | includes "direct_message", "group_message", or "channel", not null|
 |`created_at`	|datetime	|not null|
 |`updated_at`	|datetime	|not null|
-
+* `owner_id` is a foreign key of the `users` table
+* has many `messages`
+* has many members users `memberships`
 
 `reactions`
 |column name	|data type	|details|
