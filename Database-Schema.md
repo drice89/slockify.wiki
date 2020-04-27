@@ -48,7 +48,7 @@ attachments
 |created_at	|datetime	|not null
 |updated_at	|datetime	|not null
 
-channels
+conversations
 |column name	|data type	|details
 |--- |--- |---
 |id	          |integer	  |not null, primary key|
@@ -56,25 +56,10 @@ channels
 |description| text| allow null|
 |owner_id| integer |indexed, foreign key|
 |is_private?|	boolean	|not null|
+|type| text | includes "direct_message", "group_message", or "channel"
 |created_at	|datetime	|not null|
 |updated_at	|datetime	|not null|
 
-group messages
-|column name	|data type	|details
-|--- |--- |---
-|id	          |integer	  |not null, primary key|
-|name|	string	|not null, unique (would not be unique in the case of multiple workspaces)|
-|creator_id| integer |indexed, foreign key|
-|created_at	|datetime	|not null|
-|updated_at	|datetime	|not null|
-
-direct messages????? do I need this since I have a recipient ID on the messages?
-|column name	|data type	|details
-|--- |--- |---
-|id	          |integer	  |not null, primary key|
-|name|	string	|not null, unique (would not be unique in the case of multiple workspaces)|
-|created_at	|datetime	|not null|
-|updated_at	|datetime	|not null|
 
 memberships
 |id	          |integer	  |not null, primary key|
