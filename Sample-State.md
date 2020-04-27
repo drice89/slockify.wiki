@@ -17,8 +17,8 @@
         body: body,
         authorId: authorId,
         recipientId: recipientId,
-        attachments: []
-        reactions: []
+        attachments: [1,2,3]
+        reactions: [1,2,4]
       }
     }
     conversations: {
@@ -26,7 +26,7 @@
         id: 5,
         name : "FunChannel",
         playlistUrl: playlistUrl,
-        members: [],
+        members: [2,4,5,6],
         type: "channel",
         ownerId: 5,
         description: "This channel is for something",
@@ -34,25 +34,25 @@
       }
     }
       attachments: {
-        id: {
-          id: id,
-          attachmentUrl: attachmentUrl,
-          messageId: messageId,
-          uploaderId: uploaderId
+        4: {
+          id: 4,
+          attachmentUrl: www.something.com,
+          messageId: 3,
+          uploaderId: 4
         }
       }
       reactions:{
-        id: {
-          id: id,
-          body: body,
-          messageId: messageId
-          authorId: authorId
+        2: {
+          id: 2,
+          body: "thumbs up emoji",
+          messageId: 5,
+          authorId: 2
         }
       }
     }
   }
   session: {
-    currentUser: currentUser,
+    currentUser: 1,
     memberships: []
   }
   ui: {
