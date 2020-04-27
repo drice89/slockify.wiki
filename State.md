@@ -2,15 +2,18 @@
 {
   entities : {
     users: {
-      id: {
-        id: id,
-        displayName: displayName,
-        title: title
+      4: {
+        id: 4,
+        displayName: "Dillon Rice",
+        title: "Developer",
+        userDescription: "A blurb about myself",
+        userAvatarUrl: assetPath(something),
+        userStatus: "emoji: out to lunch"
       }
     }
     messages: {
-      id: {
-        id: id,
+      1: {
+        id: 1,
         body: body,
         authorId: authorId,
         recipientId: recipientId,
@@ -19,13 +22,15 @@
       }
     }
     conversations: {
-      id: {
-        id: id,
-        name : name,
-        description: description,
-        playlistUrl: playlistUrl.
-        members: []
-        type: type
+      5: {
+        id: 5,
+        name : "FunChannel",
+        playlistUrl: playlistUrl,
+        members: [],
+        type: "channel",
+        ownerId: 5,
+        description: "This channel is for something",
+        isPrivate: "true"
       }
     }
       attachments: {
@@ -45,32 +50,10 @@
         }
       }
     }
-  conversation_policies: {
-    "direct message": {
-      type: "direct message",
-      addUsers: false,
-      allowAdmins: false,
-      minUsers: 2,
-      maxUsers: 2
-    }
-    "group message": {
-      type: "groupMessage message",
-      addUsers: false,
-      allowAdmins: false,
-      minUsers: 3,
-      maxUsers: 15
-    }
-    "channel": {
-      type: "channel",
-      addUsers: true,
-      allowAdmins: true,
-      allowAdmins: true,
-      minUsers: 3,
-      maxUsers: "unlimited"
-    }
   }
   session: {
-    currentUser: currentUser
+    currentUser: currentUser,
+    memberships: []
   }
   ui: {
     unreadMessage: boolean,
