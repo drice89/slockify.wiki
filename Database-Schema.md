@@ -66,7 +66,7 @@ memberships
 |id	          |integer	  |not null, primary key|
 |--- |--- |---
 |member_id|  integer	  |not null, indexed, foreign key|
-|membership_id| integer |not null, indexed, polymorphic|
+|membership_id| integer |not null, indexed, foreign key|
 |membership_type|string | direct, channel, or group, not null, indexed| 
 
 
