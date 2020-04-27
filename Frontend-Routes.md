@@ -25,8 +25,6 @@ The following routes, defined in `App`, will render components to the right of t
   * `DayDivider`
   * `Message`
     * `MessageHeader` including user avatar, author display name, time the message was sent
-    * `Attachments`
-    * `Reactions`
   * `TextInput`
 * `/:user_id/:conversation_id/details/top`
   * Open right side `Panel`
