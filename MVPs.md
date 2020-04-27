@@ -24,7 +24,3 @@ Slockify - A slack clone with collaborative Spotify playlists on each channel
 ## 9. Bonus: Channel Playlist (2 days, 5/8/20)
   * When user adds channel, new playlist is created on channel side panel
   * User can type "/add_song {song name}" and add a song to playlist
-## 10. Bonus: Reactions and Attachments (2 days, tbd)
-  * Users can send reactions and attachments
-  * Users can search for attachments
-
