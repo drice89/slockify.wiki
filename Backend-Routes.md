@@ -27,13 +27,13 @@
 
 `PATCH` `/api/conversations/:conversation_id/messages/:id` - edits a messages for a given channel/dm/gm
 
-`DELETE` `/api/message/:id` - deletes a messages for a given channel/dm/gm
+`DELETE` `/api/messages/:id` - deletes a messages for a given channel/dm/gm
 
 ### **`Conversations`**
 
 `GET` `/api/:user_id/conversations` - get all conversations currently available to a specific user
 
-'GET` `/api/conversation/:id` - get specific conversation details
+'GET` `/api/conversations/:id` - get specific conversation details
 
 `POST` `/api/conversations` - create new conversation
 
