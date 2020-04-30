@@ -37,9 +37,9 @@
 
 `POST` `/api/conversations` - create new conversation
 
-`DELETE` `/api/conversation/:id` - delete channel
+`DELETE` `/api/conversations/:id` - delete channel
 
-`PATCH` `/api/conversation/:id` - edit channel (add new user, change topic, etc)
+`PATCH` `/api/conversations/:id` - edit channel (add new user, change topic, etc)
 
 
 
