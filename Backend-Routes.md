@@ -33,7 +33,7 @@
 
 `GET` `/api/:user_id/conversations` - get all conversations currently available to a specific user
 
-'GET` `/api/conversations/:id` - get specific conversation details
+`GET` `/api/conversations/:id` - get specific conversation details
 
 `POST` `/api/conversations` - create new conversation
 
