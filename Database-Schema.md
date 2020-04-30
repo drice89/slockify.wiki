@@ -44,7 +44,8 @@
 |`description`| text| allow null|
 |`owner_id`| integer |indexed, foreign key|
 |`is_private?`|	boolean	|not null|
-|`playlist_url`| text | not if type == "channel"
+|`playlist_url`| string | not if type == "channel"
+|`restricted_playlist`|  boolean | allow null. If true, only admins can edit playlist|
 |`type`| text | includes "direct_message", "group_message", or "channel", not null|
 |`created_at`	|datetime	|not null|
 |`updated_at`	|datetime	|not null|
