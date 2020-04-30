@@ -24,6 +24,7 @@
         id: 5,
         name : "FunChannel",
         playlistUrl: playlistUrl,
+        restrictedPlaylist: false,
         members: [2,4,5,6],
         type: "channel",
         ownerId: 5,
