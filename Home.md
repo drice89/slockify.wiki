@@ -1,6 +1,6 @@
 Welcome to the slockify wiki!
 
-* [Live App](#)
+* [Live App](https://slockify.herokuapp.com/)
 * [MVPs](https://github.com/drice89/slockify/wiki/MVPs)
 * [Database Schema](https://github.com/drice89/slockify/wiki/Database-Schema)
 * [State](https://github.com/drice89/slockify/wiki/State)
