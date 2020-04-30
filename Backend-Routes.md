@@ -31,7 +31,7 @@
 
 ### **`Conversations`**
 
-`GET` `/api/:user_id/conversations` - get all conversations currently available to a specific user
+`GET` `/api/users/:user_id/conversations` - get all conversations currently available to a specific user
 
 `GET` `/api/conversations/:id` - get specific conversation details
 
