@@ -21,19 +21,19 @@
 
 ### **`messages`**
 
-`GET` `/api/:conversation_id/messages` - returns messages, attachments, and reactions for a given channel/dm/gm
+`GET` `/api/conversation/:conversation_id/messages` - returns messages, attachments, and reactions for a given channel/dm/gm
 
-`POST` `/api/:conversation_id/messages` - adds a messages for a given channel/dm/gm
+`POST` `/api/conversation/:conversation_id/messages` - adds a messages for a given channel/dm/gm
 
-`PATCH` `/api/:conversation_id/message/:id` - edits a messages for a given channel/dm/gm
+`PATCH` `/api/conversation/:conversation_id/message/:id` - edits a messages for a given channel/dm/gm
 
-`DELETE` `/api/:conversation_id/message/:id` - deletes a messages for a given channel/dm/gm
+`DELETE` `/api/message/:id` - deletes a messages for a given channel/dm/gm
 
 ### **`Conversations`**
 
 `GET` `/api/:user_id/conversations` - get all conversations currently available to a specific user
 
-'GET` `/api/conversations/:id - get specific conversation details
+'GET` `/api/conversations/:id` - get specific conversation details
 
 `POST` `/api/conversations` - create new conversation
 
