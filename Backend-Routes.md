@@ -43,11 +43,10 @@
 
 ### **`Memberships`**
 
-`POST` `/api/memberships` - create new conversation
+`POST` `/api/memberships` - subscribe to a conversation
 
-`DELETE` `/api/memberships/:id` - delete channel
+`DELETE` `/api/memberships/:id` - delete a subscription to a conversation
 
-`PATCH` `/api/memberships/:id` - edit channel (add new user, change topic, etc)
-
+`PATCH` `/api/memberships/:id` - edit a subscription (for adding admin privileges)
 
 
