@@ -23,11 +23,11 @@
 
 `GET` `/api/conversations/:conversation_id/messages` - returns messages, attachments, and reactions for a given channel/dm/gm
 
-`POST` `/api/conversations/:conversation_id/messages` - adds a messages for a given channel/dm/gm
+`POST` `/api/messages` - adds a message
 
-`PATCH` `/api/conversations/:conversation_id/messages/:id` - edits a messages for a given channel/dm/gm
+`PATCH` `/api/messages/:id` - edits a message
 
-`DELETE` `/api/messages/:id` - deletes a messages for a given channel/dm/gm
+`DELETE` `/api/messages/:id` - deletes a message
 
 ### **`Conversations`**
 
@@ -41,6 +41,13 @@
 
 `PATCH` `/api/conversations/:id` - edit channel (add new user, change topic, etc)
 
+### **`Memberships`**
+
+`POST` `/api/memberships` - create new conversation
+
+`DELETE` `/api/memberships/:id` - delete channel
+
+`PATCH` `/api/memberships/:id` - edit channel (add new user, change topic, etc)
 
 
 
