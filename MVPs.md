@@ -19,8 +19,8 @@ Slockify - A slack clone with collaborative Spotify playlists on each channel
   * User can message multiple recipients
 ## 7. A production README (NB: check out the sample production README) (0.5 days, 5/5/20)
   * Production README available on GitHub
-## 8. Bonus: Search Messages (1.5 days, 5/6/20)
-  * User can search messages for text or attachments
+## 8. Bonus: Spotify SSO (1.5 days, 5/6/20)
+  * User can login with spotify
 ## 9. Bonus: Channel Playlist (2 days, 5/8/20)
   * When user adds channel, new playlist is created on channel side panel
   * User can type "/add_song {song name}" and add a song to playlist
